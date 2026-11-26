@@ -27,12 +27,12 @@
 
 | | |
 |---|---|
-| [🎯 O que é o Gnosis IA](#o-que-e) | [⚙️ Backend](#backend) |
-| [✨ O que dá para fazer](#recursos) | [🌐 Frontend web](#frontend) |
-| [🧩 Como funciona](#como-funciona) | [📱 Mobile](#mobile) |
-| [🧠 A inteligência artificial](#ia) | [🔌 MCP](#mcp) |
-| [🚀 Como rodar](#como-rodar) | [🛠️ Tecnologias usadas](#stack) |
-| [☁️ Deploy](#deploy) | [📁 Estrutura do projeto](#estrutura) |
+| [🎯 O que é o Gnosis IA](#user-content-o-que-e) | [⚙️ Backend](#user-content-backend) |
+| [✨ O que dá para fazer](#user-content-recursos) | [🌐 Frontend web](#user-content-frontend) |
+| [🧩 Como funciona](#user-content-como-funciona) | [📱 Mobile](#user-content-mobile) |
+| [🧠 A inteligência artificial](#user-content-ia) | [🔌 MCP](#user-content-mcp) |
+| [🚀 Como rodar](#user-content-como-rodar) | [🛠️ Tecnologias usadas](#user-content-stack) |
+| [☁️ Deploy](#user-content-deploy) | [📁 Estrutura do projeto](#user-content-estrutura) |
 
 ---
 
